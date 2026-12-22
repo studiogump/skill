@@ -38,11 +38,15 @@ Il prezzo in menu comprende l'IVA: va tolta prima del calcolo (di norma 10% per 
 
 ## 6. Impaginare
 
-Scrivere i contenuti in un file JSON come `assets/esempio.json`, poi:
+Usare i modelli in `references/pagine.md` e creare due file con gli stessi contenuti: `menu-stampa.html` (A4) e `menu-telefono.html` (per il QR). Se non si possono creare file, dare il codice delle due pagine nella risposta.
 
-    python3 scripts/genera_menu.py menu.json cartella-di-uscita
+Dopo averli scritti, rileggerli e controllare che:
 
-Escono `menu-stampa.html` (A4) e `menu-telefono.html` (per il QR). Lo script si ferma se un codice di allergene non esiste e avvisa per ogni piatto senza allergeni indicati. Quando cambiano i prezzi si modifica il JSON e si rilancia.
+- piatti, prezzi e codici siano uguali nelle due pagine e uguali a quelli dell'utente;
+- ogni codice di allergene sia tra 1 e 14;
+- ogni piatto senza allergeni o senza prezzo compaia nell'elenco delle cose da confermare.
+
+Quando cambia un prezzo o un piatto, aggiornare entrambi i file.
 
 Per la tipografia, seguire `references/stampa.md`.
 
