@@ -1,0 +1,21 @@
+{
+  "locale": "Trattoria di Esempio",
+  "sottotitolo": "Cucina di casa",
+  "note": ["Prezzi in euro. Coperto 2.", "Le informazioni su allergeni e ingredienti sono nella documentazione scritta, disponibile su richiesta al personale."],
+  "sezioni": [
+    {
+      "nome": "Antipasti",
+      "piatti": [
+        { "nome": "Crostini misti", "descrizione": "Pane tostato con fegatini, pomodoro e fagioli.", "prezzo": "8", "allergeni": [1, 4, 9, 12] },
+        { "nome": "Insalata di campo", "descrizione": "Verdure crude, olio e limone.", "prezzo": "6", "allergeni": [] }
+      ]
+    },
+    {
+      "nome": "Primi",
+      "piatti": [
+        { "nome": "Tortelli di patate", "descrizione": "Pasta fresca ripiena, condita con ragù di carne.", "prezzo": "12", "allergeni": [1, 3, 7, 9, 12] },
+        { "nome": "Spaghetti alle vongole", "descrizione": "Aglio, prezzemolo e vino bianco.", "prezzo": "15", "allergeni": [1, 12, 14], "decongelato": true }
+      ]
+    }
+  ]
+}

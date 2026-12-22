@@ -1,0 +1,10 @@
+{
+  "name": "gump-menu",
+  "displayName": "Gump Menu",
+  "version": "1.0.0",
+  "description": "Menu per ristoranti, bar ed enoteche in italiano: struttura, descrizioni, prezzi, allergeni, food cost, stampa e versione per il QR.",
+  "author": { "name": "Studio Gump", "url": "https://www.studiogump.com" },
+  "homepage": "https://www.studiogump.com",
+  "license": "MIT",
+  "keywords": ["menu", "ristorante", "allergeni", "food cost", "stampa", "italiano"]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "studiogump",
+  "owner": { "name": "Studio Gump", "url": "https://www.studiogump.com" },
+  "description": "Skill per Claude nate dal lavoro di uno studio creativo italiano.",
+  "plugins": [
+    {
+      "name": "gump-menu",
+      "source": "./plugins/gump-menu",
+      "description": "Menu per ristoranti, bar ed enoteche in italiano: struttura, descrizioni, prezzi, allergeni, food cost, stampa e versione per il QR."
+    }
+  ]
+}
